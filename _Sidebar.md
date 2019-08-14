@@ -23,4 +23,4 @@
 &emsp;&emsp;◌ [Password Hasher](DGLux-Server---Password-Hasher)<br/>
 &emsp;◌ [SSL Setup](DGLux-Server---SSL)<br/>
 &emsp;◌ [Docker](Docker)<br/>
-&emsp;◌ [Audit Feature](Audit-Feature)
+&emsp;◌ [Audit](Audit-Feature)
