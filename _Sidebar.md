@@ -3,6 +3,7 @@
 &emsp;◌ [Node API](Node-API)<br/>
 &emsp;&emsp;◌ [Methods](Methods)<br/>
 &emsp;&emsp;◌ [Broker](Broker)<br/>
+&emsp;&emsp;&emsp;◌ [Broker Discovery](Broker-Discovery)<br/>
 &emsp;&emsp;◌ [Configs](Configs)<br/>
 &emsp;&emsp;◌ [Value Types](Value-Types)<br/>
 &emsp;◌ [Tokens](Tokens)<br/>
