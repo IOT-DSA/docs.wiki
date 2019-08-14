@@ -1,4 +1,5 @@
 **Protocol**<br/>
+&emsp;◌ [Design](Design)<br/>
 &emsp;◌ [Initializing Connection](Protocol-Communication)<br/>
 &emsp;◌ [Node API](Node-API)<br/>
 &emsp;&emsp;◌ [Methods](Methods)<br/>
