@@ -2,6 +2,7 @@ Welcome to the DSA Wiki!
 
 ## Protocol
 
+&emsp;◌ [Design](Design)<br/>
 &emsp;◌ [Initializing Connection](Protocol-Communication)<br/>
 &emsp;◌ [Node API](Node-API)<br/>
 &emsp;&emsp;◌ [Methods](Methods)<br/>
