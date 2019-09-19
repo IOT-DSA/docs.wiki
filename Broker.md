@@ -1,17 +1,15 @@
-The broker is a special system that handles DSLinks. All DSLinks must connect to a broker. Permissions for DSLinks are handled in the broker. The DSLink does not handle any permissions.
+The broker is a unique system that manages DSLinks. All DSLinks must connect to a broker. The broker also handles all the permissions for the DSLinks.
 
 Root Nodes
 ---
 These nodes are children of the root path, "/".
 
-* data
-  * Provides a easily accessible way to publish data.
-* defs
-  * Definitions for various internal structures which get referenced by nodes.
+* [data](../Data-node)
+  * Provides an easy way to publish data.
 * downstream
-  * Active, fully-authenticated, DSLink connection.
+  * Contains active, fully-authenticated, DSLink connections.
 * sys
   * quarantine
-    * An active DSLink connection that is semi-authenticated. It is awaiting permission from the broker before it can send/retrieve any data from the broker. The broker *can* close the connection if the DSLink attempts to make a request or send data without being fully-authenticated.
+    * An active DSLink connection that is semi-authenticated. It is awaiting permission from the broker before it can send/request any data from the broker. The broker *can* close the connection if the DSLink attempts to make a request or send data without being fully authenticated.
 * upstream
   * Upstream brokers are accessible here.
