@@ -4,7 +4,7 @@ Root Nodes
 ---
 These nodes are children of the root path, "/".
 
-* [data](../Data-node)
+* [data](Data-node)
   * Provides an easy way to publish data.
 * downstream
   * Contains active, fully-authenticated, DSLink connections.
