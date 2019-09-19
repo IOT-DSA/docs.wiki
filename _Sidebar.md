@@ -24,3 +24,4 @@
 &emsp;◌ [SSL Setup](DGLux-Server---SSL)<br/>
 &emsp;◌ [Docker](Docker)<br/>
 &emsp;◌ [Audit](Audit-Feature)
+&emsp;◌ [Data Node](Data-node)
