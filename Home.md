@@ -30,3 +30,4 @@ Welcome to the DSA Wiki!
 &emsp;◌ [SSL Setup](DGLux-Server---SSL)<br/>
 &emsp;◌ [Docker](Docker)<br/>
 &emsp;◌ [Audit](Audit-Feature)<br/>
+&emsp;◌ [Data Node](Data-node)<br/>
