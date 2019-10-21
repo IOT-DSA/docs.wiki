@@ -23,9 +23,9 @@ To create a token, access the `/sys/tokens/{username}/` node and use the **Add T
 
 When creating a token, use these parameters:
 
- - **TimeRange**: A date and time string that indicates when this token is valid. Example: `2017-03-10T00:00:00/2017-03-11T12:00:00`
+ - **TimeRange**: A time range that indicates when this token is valid. Example: `2017-03-10T00:00:00/2017-03-11T12:00:00`. If you don't change this parameter and keep it default, the token is valid right away and has no expiration date.
  - **Count**: An integer that limits how many times this token can be used. If no number is specified, there is no limit.
- - **Managed**: A boolean value. When TRUE, the token is managed, meaning that token expiration or removal causes all DSLinks connected via this token to be disconnected and removed from the broker.
+ - **Managed**: A boolean value. When **TRUE**, the token is managed, meaning that token expiration or removal causes all DSLinks connected via this token to be disconnected and removed from the broker. If the value is **FALSE**, the existing connections persist when a token is removed or expired.
 
 ## Using a Token
 On the first use, specify a token in the command line.
