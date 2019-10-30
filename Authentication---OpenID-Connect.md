@@ -1,5 +1,3 @@
-# OpenID Connect Authentication
-
 ### What is OpenID Connect
 
 [OpenID Connect](https://openid.net/connect/) is a simple identity layer on top of the OAuth 2.0 protocol. It enables DGLux to verify users based on authentication performed by a 3rd party Authorization Server and to obtain basic profile information about the user. See the official OpenID Connect [Frequently Asked Questions](http://openid.net/connect/faq/) for more information.
