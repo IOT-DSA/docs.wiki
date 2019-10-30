@@ -17,6 +17,7 @@
 **DSA Server**<br/>
 &emsp;◌ [Server Configuration](DSA-Server-Options)<br/>
 &emsp;◌ [CLI Tools](CLI-Tools)<br/>
+&emsp;◌ [DSA Permission Basics](DSA-Permissions-Basics)<br/>
 &emsp;◌ [DSA Permission Model](DSA-Permission-Model)<br/>
 &emsp;&emsp;◌ [Permission List for the Root](Permission-List-for-the-Root)<br/>
 &emsp;◌ [Authentication](Authentication)<br/>
