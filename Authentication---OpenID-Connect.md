@@ -27,3 +27,28 @@ The DGLux server configuration must be updated to direct login requests to the O
   "secret": "<secret from the OpenID Connect Provider>"
 }
 ```
+
+The DGLux server will attempt to connect to the issuer address and locate the openid-configuration automatically. It will connect to `<issuer_url>/.well-known/openid-configuration` to try and retrieve the configuration. In the event that your OpenID Connect Provider requires additional components, such as a query string, it may be necessary to provide a link to the entire OpenID Configuration address in the `"issuer"` field above. Example: 
+
+`"issuer": "https://somedomin.b2clogin.com/somedomain.onmicrosoft.com/v2.0/.well-known/openid-configuration?p=B2C_somedomain"`
+
+There are two optional configuration parameters for the OpenID Connect configuration. 
+The first is `"usernameKey"`. OpenID Connect Providers may be inconsistent with the value passed to represent a preferred username, by default DGLux Server will try to use the value found in the `"preferred_username"` key returned by the Provider, and will fall back to `"sub"` (which is often a less desirable unique indicator). The `"usernameKey"` configuration value allows you to specify which key from the Provider should be used as the username. Example:
+
+`"usernameKey": "email"`
+
+The second optional parameter is to specify the scopes sent for the OpenID Connect request. By default the DGLux server will request 3 scopes. The first is `"openid"` which is required for all OpenID Connect requests. This will always be added by the DGLux server and should never be included manually. The additional two scopes are `"email"` and `"profile"`. In the event you wish to specify additional scopes, you can use the `"scopes"` configuration parameter. This parameter is a list of strings. Note: If you provide additional scopes it will _replace_ the email and profile scopes. So if you wish to add the `"nickname"` scope, but also receive profile and email, then you must specify all three as the scope configuration parameter. Example:
+
+`"scope": ["nickname", "profile", "email"]`
+
+An example of a fully configured OpenID Connect block within the server.json file:
+
+```
+"openId": {
+  "issuer": "https://my.issuer.com",
+  "clientId": "myAppClientId",
+  "secret": "longSecretValuexew8ewe230sda83232sdd",
+  "usernameKey": "email",
+  "scope": ["nickname", "profile", "email"]
+}
+```
