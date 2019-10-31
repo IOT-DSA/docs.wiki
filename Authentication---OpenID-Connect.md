@@ -24,4 +24,5 @@ The DGLux server configuration must be updated to direct login requests to the O
   "issuer": "<issuer URI from above>",
   "clientId": "<client_id from OpenID Connect Provider>",
   "secret": "<secret from the OpenID Connect Provider>"
-}```
+}
+```
