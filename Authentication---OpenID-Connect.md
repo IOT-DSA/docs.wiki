@@ -20,7 +20,7 @@ The DGLux server configuration must be updated to direct login requests to the O
 
 * Change the `"authType"` value to `"openId"
 * At the bottom of the server.json file, add the following section:
-```
+```json
 "openId": {
   "issuer": "<issuer URI from above>",
   "clientId": "<client_id from OpenID Connect Provider>",
