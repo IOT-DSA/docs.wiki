@@ -62,6 +62,8 @@ Example LDAP configuration:
 
 ## openId
 
+See [Authentication - OpenID Connect](Authentication---OpenID-Connect) for additional documentation.
+
 For authentication against an OpenID Connect Provider. This authentication type required configuration both locally and on the remote OpenID Connect authorization provider.
 
 You must configure the OpenID Connect authentication provider server settings in "servers.json" as key/value pairs:
