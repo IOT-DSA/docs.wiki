@@ -27,6 +27,8 @@ When creating a token, use these parameters:
  - **Count**: An integer that limits how many times this token can be used. If no number is specified, there is no limit.
  - **Managed**: A boolean value. When **TRUE**, the token is managed, meaning that token expiration or removal causes all DSLinks connected via this token to be disconnected and removed from the broker. If the value is **FALSE**, the existing connections persist when a token is removed or expired.
 
+There is no CLI tool to create a token at the moment. However, feel free to write a simple bash script to generate a token node directly in the **tokens.json** file. In this case, you’ll need to restart broker for it to pick up that new token.
+
 ## Using a Token
 On the first use, specify a token in the command line.
 
