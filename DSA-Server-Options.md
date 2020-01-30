@@ -447,7 +447,17 @@ When enabled, this value will add Cache-Control headers for 300 seconds on stati
 
 ## serverLogLevel
 
-Sets the log level verbosity. Levels are: `NONE`; `SEVERE`; `WARNING`; `INFO`; `FINE`; `FINEST`; `ALL`; `DEBUG`. Each level will report its level and all prior to it. (Example: INFO will log all INFO, WARNING and SEVERE messages).
+Sets the log level verbosity. Each level will report its level and all prior to it. (Example: INFO will log all INFO, WARNING and SEVERE messages). Levels are:
+
+* OFF - a special level to turn off all the logging.
+* DEBUG - a special level to turn on logging for all levels.
+* FINEST - level for highly detailed tracing.
+* FINER - level for fairly detailed tracing.
+* FINE - level for tracing information.
+* CONFIG - level for static configuration messages.
+* INFO - level for informational messages.
+* WARNING - level for potential problems and worse.
+* SEVERE - level for serious failures only.
 
 **Default Value**: INFO
 
