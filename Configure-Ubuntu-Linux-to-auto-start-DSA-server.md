@@ -14,15 +14,14 @@ After=syslog.target network.target
 [Service]
 LimitNOFILE=65535
 Type=forking
-ExecStart=/opt/dsa/dsa-server/bin/daemon.sh start
-ExecReload=/opt/dsa/dsa-server/bin/daemon.sh restart
-ExecStop=/opt/dsa/dsa-server/bin/daemon.sh stop
+ExecStart=/opt/dsa/dglux-server/bin/daemon.sh start
+ExecReload=/opt/dsa/dglux-server/bin/daemon.sh restart
+ExecStop=/opt/dsa/dglux-server/bin/daemon.sh stop
 
 [Install]
 WantedBy=multi-user.target
 ``` 
-**/opt/dsa/dsa-server** is where you installed the DSA server.
-Save the file and continue.
+**Important!** Make sure to verify paths to your **daemon.sh** file above. It is the same directory where you installed DSA. Save the file and continue.
 
 ### 3. Enable auto-start
 ```bash
