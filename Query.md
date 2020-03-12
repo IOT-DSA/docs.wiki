@@ -13,11 +13,11 @@
     - list of attributes the shows in result of the query
     - when value is "*", result has all attributes
     - when omitted, the query result ignores attribute
-  - **"any node name"** (filter structure, see filters section below)
+  - **"any node name"** (filter structure, see filters section below)  optional
     - query for a specific node, show it in result when node exists and match filters
-  - **"?actions"** wildcard action node (filter structure, see filters section below)
+  - **"?actions"** wildcard action node (filter structure, see filters section below)  optional
     - query for all action nodes except those already have a filter with its name
-  - **"*"** wildcard node (filter structure, see filters section below)
+  - **"*"** wildcard node (filter structure, see filters section below)  optional
     - query for all non-action children nodes except those already have a filter with its name
   
 #### Filter Structure
