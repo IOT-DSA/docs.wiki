@@ -50,7 +50,7 @@ Filter's **fieldName** can be a config, an attribute, a node name, or "?value"
 #### Response
 same as list method response, see https://github.com/IOT-DSA/docs/wiki/Methods#list
 
-### Example
+### Request Example
 ```javascript
 {
   "rid": 1,
