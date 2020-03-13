@@ -13,17 +13,21 @@
     - list of attributes the shows in result of the query
     - when value is "*", result has all attributes
     - when omitted, the query result ignores attribute
-  - **"any node name"** (filter structure, see filters section below)  optional
-    - query for a specific node, show it in result when node exists and match filters
-  - **"?actions"** wildcard action node (filter structure, see filters section below)  optional
+  - **"any node name"**  optional
+    - query for a node with known node name
+    - {"?filter": FilterStructure, "?value":"live"|"snapshot"}
+    - **?filter** optional, see filters section below
+    - **?value** optional
+  - **"?actions"** wildcard action node, optional
     - query for all action nodes except those already have a filter with its name
-  - **"*"** wildcard node (filter structure, see filters section below)  optional
+    - {"?filter": FilterStructure, "?value":"live"|"snapshot"}
+  - **"*"** wildcard node,  optional
     - query for all non-action children nodes except those already have a filter with its name
+    - {"?filter": FilterStructure, "?value":"live"|"snapshot"}
   
 #### Filter Structure
-- empty filter => always match
-  - {}
-  - show the node in response as long as the nod exist
+when filter structure is omitted, show the node in result as long as node exists
+
 - equal
   - {"field": fieldName, "=": value, "mode":"live"}
   - mode is optional, when omitted, it means snapshot (check only once)
@@ -61,9 +65,12 @@ same as list method response, see https://github.com/IOT-DSA/docs/wiki/Methods#l
     "?configs": "*", // all configs
     "?attributes": ["@unit"],
     "nodeA": {}, // show nodeA if it exists
-    "nodeB": {"field": "?value", ">": 1}, // show nodeB if its value is number and value > 1
-    "nodeC": {"field": "version", "=": 3}, // show nodeC if it has child node version and version's value is 3
-    "*" : {"all":[{"field": "$type", "=": "number"}, {"field": "@unit", "=": "kWh"}]} // show all the other children if they match both filters
+    "nodeB": {"?filter": {"field": "?value", ">": 1}}, // show nodeB if its value is number and value > 1
+    "nodeC": {"?filter": {"field": "version", "=": 3}}, // show nodeC if it has child node version and version's value is 3
+    "*" : {
+      "?filter": {"all":[{"field": "$type", "=": "number"}, {"field": "@unit", "=": "kWh"}]}, // show all the other children if they match both filters
+      "?value": "live" // subscribe to its value
+    }
   }
 }
 ```
