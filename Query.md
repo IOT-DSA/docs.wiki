@@ -53,6 +53,9 @@ Filter's **fieldName** can be a config, an attribute, a node name, or "?value"
 
 #### Response
 same as list method response, see https://github.com/IOT-DSA/docs/wiki/Methods#list
+- when there is no value, return [name, node, value]
+- when there is a value, return [name, node, value]
+- when node is removed or no longer matching filter, return {"name":name, "change":"removed"}
 
 ### Request Example
 ```javascript
