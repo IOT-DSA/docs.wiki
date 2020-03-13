@@ -65,7 +65,7 @@ same as list method response, see https://github.com/IOT-DSA/docs/wiki/Methods#l
     "?configs": "*", // all configs
     "?attributes": ["@unit"],
     "nodeA": {}, // show nodeA if it exists
-    "nodeB": {"?filter": {"field": "?value", ">": 1}}, // show nodeB if its value is number and value > 1
+    "nodeB": {"?filter": {"field": "?value", ">": 1}, "?value": "snapshot"}, // show nodeB if its value is number and value > 1, and show its value (only once)
     "nodeC": {"?filter": {"field": "version", "=": 3}}, // show nodeC if it has child node version and version's value is 3
     "*" : {
       "?filter": {"all":[{"field": "$type", "=": "number"}, {"field": "@unit", "=": "kWh"}]}, // show all the other children if they match both filters
