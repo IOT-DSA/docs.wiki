@@ -12,6 +12,8 @@
    - profile can define configs, attributes and children nodes
    - profile paths are paths relative to the $base/defs/profile/
    - $is must be the second update in a list api, or the first when $base is null
+ - **$hidden** (require:read)
+   - whether the node is shown in UI (data tree, metric tree)
  - **$disconnectedTs**
    - timestamp of when the remote node get disconnected
    - this value should be null or undefined when device is connected
@@ -21,6 +23,8 @@
  - **$type** (require:read)
    - type of subscription value
    - node is not subscribable if $type is not specified
+ - **$editor**
+   - which editor is used to display the value in UI
  - **$writable** (require:read)
    - whether the set method can be called to this node
    - only valid on a node with value type ($type)
