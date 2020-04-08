@@ -668,3 +668,7 @@ Example:
   }
 ```
 **Default Value**: null
+
+## defaultLocale
+
+The default locale used by dglux
