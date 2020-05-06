@@ -35,3 +35,4 @@ Welcome to the DSA Wiki!
 &emsp;◌ [Data Node](Data-node)<br/>
 &emsp;◌ [Install NGINX with DSA Server](Install-NGINX-with-DSA-Server)<br/>
 &emsp;◌ [Configure Ubuntu Linux to auto start DSA server](Configure-Ubuntu-Linux-to-auto-start-DSA-server)<br/>
+&emsp;◌ [Troubleshooting](Troubleshooting)<br/>
