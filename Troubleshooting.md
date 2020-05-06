@@ -1,3 +1,10 @@
+- [How can I access the server's log file?](#how-can-i-access-the-server-s-log-file-)
+  * [Using DGLux designer](#using-dglux-designer)
+  * [Using file system](#using-file-system)
+- [How can I access dslink's log file?](#how-can-i-access-dslink-s-log-file-)
+  * [Using DGLux designer](#using-dglux-designer-1)
+  * [Using file system](#using-file-system-1)
+
 ## How can I access the server's log file?
 ### Using DGLux designer
 1. Open **Data** tab.
@@ -8,7 +15,7 @@
 
 <img src="https://raw.githubusercontent.com/IOT-DSA/docs/master/images/server%20log.png" width="500" alt="Server Log">
 
-### Using ftp/ssh access to the file system
+### Using file system
 1. Open the DGLux server directory.
 1. Go to **logs**
 1. Download **dglux_server.log**.
@@ -24,7 +31,7 @@
 
 <img src="https://github.com/IOT-DSA/docs/raw/master/images/dslink%20log.png" width="500" alt="DSLink Log">
 
-### Using ftp/ssh access to the file system
+### Using file system
 1. Open the DGLux server directory.
 1. Go to **logs**
 1. Download **\<dslink name\>.log**.
