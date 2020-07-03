@@ -1,9 +1,11 @@
-- [How can I access the server's log file?](#how-can-i-access-the-server-s-log-file-)
+- [How can I access the server's log file?](#how-can-i-access-the-server-s-log-file)
   * [Using DGLux designer](#using-dglux-designer)
   * [Using file system](#using-file-system)
-- [How can I access dslink's log file?](#how-can-i-access-dslink-s-log-file-)
+- [How can I access dslink's log file?](#how-can-i-access-dslink-s-log-file)
   * [Using DGLux designer](#using-dglux-designer-1)
   * [Using file system](#using-file-system-1)
+- [How do I restart a dslink?](#how-do-i-restart-a-dslink)
+- [How do I clear dslink duplicates running in the background?](#how-do-i-clear-dslink-duplicates-running-in-the-background)
 
 ## How can I access the server's log file?
 ### Using DGLux designer
