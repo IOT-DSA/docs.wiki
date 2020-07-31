@@ -29,7 +29,7 @@ Welcome to the DSA Wiki!
 &emsp;◌ [Authentication](Authentication)<br/>
 &emsp;&emsp;◌ [OpenID Connect](Authentication---OpenID-Connect)<br/>
 &emsp;&emsp;◌ [Password Hasher](DGLux-Server---Password-Hasher)<br/>
-&emsp;◌ [SSL Setup](DGLux-Server---SSL)<br/>
+&emsp;◌ [DGLux Server SSL (HTTPS)](DGLux-Server-SSL-(HTTPS))<br/>
 &emsp;◌ [Docker](Docker)<br/>
 &emsp;◌ [Audit](Audit-Feature)<br/>
 &emsp;◌ [Data Node](Data-node)<br/>
