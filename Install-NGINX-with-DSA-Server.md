@@ -118,9 +118,9 @@ server {
     listen 443 ssl default_server;
     server_name your-domain.com;
 
-    ssl_certificate /opt/dsa/dglux-server/certs/aiqCert.pem;
-    ssl_certificate_key /opt/dsa/dglux-server/certs/aiqKey.pem;
-    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_certificate /opt/dsa/dglux-server/certs/yourCert.pem;
+    ssl_certificate_key /opt/dsa/dglux-server/certs/yourCertKey.pem;
+    ssl_protocols TLSv1.2;
     ssl_prefer_server_ciphers on;
     ssl_ciphers 'EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH';
 
@@ -169,17 +169,7 @@ ln -s /etc/nginx/sites-available/dglux.conf /etc/nginx/sites-enabled/dglux.conf
 
 ## 6. Remove "default_server" directive from the default virtual host configuration
 ```
-nano /etc/nginx/sites-available/default
-```
-The following default lines
-```nginx
-listen 80 default_server;
-listen [::]:80 default_server;
-```
-should be changed as following
-```nginx
-listen 80;
-listen [::]:80;
+rm /etc/nginx/sites-enabled/default
 ```
 
 ## 7. Check NGINX configuration syntax
