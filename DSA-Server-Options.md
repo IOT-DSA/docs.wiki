@@ -100,6 +100,12 @@ An example `server.json` is:
   "blockOutsideGuests": false,
   "customLogo": null,
   "passwordExpireAfterDays" : 0,
+  "password_requirements": {
+    "length": 8,
+    "numbers": true,
+    "mix_case": true,
+    "special_characters": false
+  },
   "smtp": {
     "server": "smtp.somedomain.com:465",
     "username": "smtpUser@somedomain.com",
@@ -632,6 +638,40 @@ Number of days before a user's password expires. After that user will be forced 
 0 means the password will not expire
 
 **Default Value**: 0
+
+## password_requirements
+
+This value enables to you customize the password requirements when a user chooses to reset their password. When this value is absent, or `null`, the length must be 8 characters but no other requirements are imposed on password contents. See each section below for more information on their behaviour in the case of a missing value.
+
+These configuration values may also be modified within the DSA server while it is running, by using the `Set` actions on the corresponding `/sys/config` configuration nodes.
+
+### length
+
+Length specifies the minimum length of a password. This value cannot be set to less than 8. If this value is less than 8, or missing, it will be default to 8.
+
+**Default Value**: 8
+
+### numbers
+
+This boolean value indicates if the password must contain a mix of letters and numbers. When set to true, a password must contain at least one letter and one number (in addition to the length value above).
+
+**Default Value**: false
+
+### mix_case
+
+This boolean value indicates if the password must contain a mix of UPPERCASE and lowercase characters. When set to true, a password must contain at least one UPPERCASE and one lowercase character.
+
+**Default Value**: false
+
+### special_characters
+
+This boolean value indicates if a password must contain at least one special character. When set to true, a password must contain at least one special character. A special character will consist of at least one of the following characters:
+
+```
+" !#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+```
+
+**Default Value**: false
 
 ## smtp
 
