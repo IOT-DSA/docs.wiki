@@ -17,6 +17,7 @@ All the Java DSlinks require Java Virtual Machine to run. Please follow the inst
 Java 8 is the required version to run DSLinks and [Java SDK](https://github.com/IOT-DSA/sdk-dslink-java).
 
 ### Node.JS
+When using JavaScript DSLinks developed with JavaScript SDK you might need to install Node.js. Use [this page](https://nodejs.org/en/) to download and install the version for your platform.
 
 ### Hardware
 
@@ -32,6 +33,18 @@ chmod 777 bin/*.sh
 You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
 
 ## Windows
+Installation steps:
+1. Extract the ZIP file provided by the Get DSA Packager.
+1. Navigate to the `dglux-server` folder in the extracted ZIP location.
+1. Open a new Command Prompt here.
+1. Run the following command:
+```
+bin\daemon.bat start
+```
+You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
+
+### Install as Windows Service
+
 
 ## macOS
 
