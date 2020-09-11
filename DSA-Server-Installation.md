@@ -1,5 +1,3 @@
-# DSA Server Installation
-
 ## Downloads Page
 Use this page to download DSA Server: http://get.iot-dsa.org/
 
