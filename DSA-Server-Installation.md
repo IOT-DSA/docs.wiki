@@ -1,5 +1,5 @@
 ## Downloads Page
-Use this page to download DSA Server: http://get.iot-dsa.org/
+Use this page to download DSA Server: http://get.iot-dsa.org
 
 ## Requirements
 
@@ -21,7 +21,9 @@ When using JavaScript DSLinks developed with JavaScript SDK you might need to in
 
 ## Linux
 Installation steps:
-1. Extract the ZIP file provided by the Get DSA Packager.
+1. Open http://get.iot-dsa.org 
+1. Select **x32/x64 Linux** platform and download package.
+1. Extract the ZIP file provided by the Get DSA Packager. The installation is self-contained so feel free to move it anywhere on the hard drive.
 1. Open a Terminal and change to the `dglux-server` directory in the extracted ZIP location.
 1. Run the following commands:
 ```
@@ -32,7 +34,9 @@ You will be able to access DGLux at http://localhost:8080. Default credentials a
 
 ## Windows
 Installation steps:
-1. Extract the ZIP file provided by the Get DSA Packager.
+1. Open http://get.iot-dsa.org 
+1. Select **x32/x64 Windows** platform and download package.
+1. Extract the ZIP file provided by the Get DSA Packager. The installation is self-contained so feel free to move it anywhere on the hard drive.
 1. Navigate to the `dglux-server` folder in the extracted ZIP location.
 1. Open a new Command Prompt here.
 1. Run the following command:
@@ -42,9 +46,23 @@ bin\daemon.bat start
 You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
 
 ### Install as Windows Service
-
+1. Open a new Command Prompt as an Administrator in the `dglux-server` folder.
+1. Run `bin\daemon.bat install-service`.
+1. Now you should see the server installed as a "DGLux Service" on your system, launched and ready to work.
 
 ## macOS
+Installation steps:
+1. Open http://get.iot-dsa.org 
+1. Select **x32/x64 macOS** platform and download package.
+1. Extract the ZIP file provided by the Get DSA Packager. The installation is self-contained so feel free to move it anywhere on the hard drive.
+1. Open a Terminal and change to the `dglux-server` directory in the extracted ZIP location.
+1. Run the following commands:
+```
+chmod 777 bin/*.sh
+./bin/daemon.sh start
+```
+You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
+
 
 ## RaspberryPi
 
