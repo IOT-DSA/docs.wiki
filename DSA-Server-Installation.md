@@ -63,6 +63,9 @@ chmod 777 bin/*.sh
 ```
 You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
 
+### Install as macOS Service
+Follow [these steps](DGLux-Server---Mac-OS-Service-Support) to install DSA Server as a service on macOS.
+
 
 ## RaspberryPi
 
