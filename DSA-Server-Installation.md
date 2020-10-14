@@ -57,6 +57,10 @@ chmod 777 bin/*.sh
 ```
 You will be able to access DGLux at http://localhost:8080. Default credentials are: **dgSuper** / **dg1234**
 
+### Install as Linux Service
+Follow [these steps](Configure-Ubuntu-Linux-to-auto-start-DSA-server) to install DSA Server as a service on Linux.
+
+
 ## Windows
 Installation steps:
 1. Open http://get.iot-dsa.org 
