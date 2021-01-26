@@ -16,6 +16,7 @@
 &emsp;◌ [Implementation Guide](SDK-Implementation-Guide)<br/>
 **DSA Server**<br/>
 &emsp;◌ [Installation](DSA-Server-Installation)<br/>
+&emsp;◌ [Update Server](Update-DSA-Server)<br/>
 &emsp;◌ [Server Configuration](DSA-Server-Options)<br/>
 &emsp;◌ [CLI Tools](CLI-Tools)<br/>
 &emsp;◌ [DSA Permission Basics](DSA-Permissions-Basics)<br/>
