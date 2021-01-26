@@ -22,6 +22,7 @@ Welcome to the DSA Wiki!
 
 ## DSA Server
 &emsp;◌ [Installation](DSA-Server-Installation)<br/>
+&emsp;◌ [Update Server](Update-DSA-Server)<br/>
 &emsp;◌ [Server Configuration](DSA-Server-Options)<br/>
 &emsp;◌ [CLI Tools](CLI-Tools)<br/>
 &emsp;◌ [DSA Permission Basics](DSA-Permissions-Basics)<br/>
