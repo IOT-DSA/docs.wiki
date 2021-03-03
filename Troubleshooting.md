@@ -1,3 +1,4 @@
+- [What's my DGLux Server build (version)?](#whats-my-dglux-server-build-version)
 - [How can I access the server's log file?](#how-can-i-access-the-servers-log-file)
   * [Using DGLux designer](#using-dglux-designer)
   * [Using file system](#using-file-system)
@@ -6,6 +7,12 @@
   * [Using file system](#using-file-system-1)
 - [How do I restart a dslink?](#how-do-i-restart-a-dslink)
 - [How do I clear dslink duplicates running in the background?](#how-do-i-clear-dslink-duplicates-running-in-the-background)
+
+## What's my DGLux Server build (version)?
+1. Open **Data** tab.
+1. Left-click **sys** -> **Metrics** panel -> **Server Build**
+
+<img src="https://raw.githubusercontent.com/IOT-DSA/docs/master/images/server_build.png" width="200" alt="Server Build">
 
 ## How can I access the server's log file?
 ### Using DGLux designer
