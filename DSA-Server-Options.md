@@ -591,7 +591,7 @@ When this value is true, dglux client will save dg5 in a formatted and json with
 
 ## allowedCorsRegexString
 
-If you wish to allow, but restrict, the access of external sites to interface with your DSA server, you can set a Regular Expression string here which much match for the external server requests to be completed.
+If you wish to allow, but restrict, the access of external sites to interface with your DSA server, you can set a Regular Expression string here which must match for the external server requests to be completed.
 
 **Default Value**: null
 
