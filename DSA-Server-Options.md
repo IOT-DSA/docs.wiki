@@ -436,6 +436,13 @@ This value is the url used to check for updates for any of the DSA Links install
 ## serverVmFlags
 
 This value is a list of flags to add to the server when being started. They only apply to the DSA server and not any managed links.
+One of the settings we recommend using when you have plenty of RAM is increasing Dart VM heap size to be able to utilize most of it.
+```
+"serverVmFlags": [
+    "--old_gen_heap_size=2048"
+] 
+```
+Where 2048 is the maximum memory available for Dart VM in MB. We don't recommend using more than 75% of available RAM so you don't compromise OS and other services. The optimal value is different case by case and might require some trial and error.
 
 **Default Value**: []
 
