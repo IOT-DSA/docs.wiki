@@ -49,7 +49,7 @@ You can specify the following LDAP server settings in “servers.json” as key/
 * `usernameAttribute`: (Optional) The usernameAttribute name as configured in the LDAP server. This setting is used as a filter when searching the LDAP server for a username. Default is `uid` if not specified.
 * `allowListUsers`: (Optional) Specifies whether the user can view and query the list of users in DGLux5. Default: false (cannot view or query)
 * `searchFilter`: (Optional) An additional search filter applied to the LDAP queries particularly when searching for users or authenticating. Filters are implemented as defined in [RFC2254](https://tools.ietf.org/html/rfc2254) with the exception of extensible matching which is currently not supported.
-* `metadata`: (Optional) Additional data about the user to be requested from the LDAP server, specified as key/value pairs. Using the metadata attribute (which should be entered as a map, but the values are ignored until provided by the LDAP query) you can set attributes like `rootUrl` and `allowDesigner` for a user if they are defined as attributes in the LDAP.
+* `metadata`: (Optional) Additional data about the user to be requested from the LDAP server, specified as key/value pairs. Using the metadata attribute (which should be entered as a map, but the values are ignored until provided by the LDAP query) you can set attributes like `rootUrl` and `allowDesigner` for a user if they are defined as attributes in the LDAP. 
 
 Example LDAP configuration:
 
@@ -64,6 +64,26 @@ Example LDAP configuration:
   "searchFilter": "(&(objectClass=Person)(|(sn=Jensen)(cn=Babs J*)))"
 }
 ```
+
+Example LDAP configuration with metadata property:
+```json
+"authType": "ldap",
+"ldap": {
+  "url": "ldap://myldap.host",
+  "dn": "cn=root,dc=myhost,dc=org",
+  "password": "myPassword",
+  "searchBase": "dc=myHost,dc=org",
+  "groupAttribute": "users",
+  "searchFilter": "(&(objectClass=Person)(|(sn=Jensen)(cn=Babs J*)))",
+  "metadata": {
+    "rootUrl": "",
+    "allowDesigner": true,
+    "customAttributeA": "",
+    "customAttributeB": 0
+  }
+}
+```
+The values of the `metadata` are ignored entirely in the configuration but it may be useful to populate them with values of the right type (boolean, string, and numbers used above). That will make it easier to troubleshoot down the line. Secondly, they're referenced the same as any top-level attribute when passed to the LDAP server. So for instance attributes for username `uid`, email `mail`, and group `gid` are passed to the LDAP server the same as the metadata attributes, then when it's returned by the LDAP server, we then separate them back into the metadata map. This may be of importance if you nest any metadata values under multiple attributes.
 
 ## openId
 
