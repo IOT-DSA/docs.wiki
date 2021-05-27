@@ -2,6 +2,7 @@
 - [How can I access the server's log file?](#how-can-i-access-the-servers-log-file)
   * [Using DGLux designer](#using-dglux-designer)
   * [Using file system](#using-file-system)
+- [What's my DSLink version?](#whats-my-dslink-version)
 - [How can I access dslink's log file?](#how-can-i-access-dslinks-log-file)
   * [Using DGLux designer](#using-dglux-designer-1)
   * [Using file system](#using-file-system-1)
@@ -28,6 +29,14 @@
 1. Open the DGLux server directory.
 1. Go to **logs**
 1. Download **dglux_server.log**.
+
+## What's my DSLink version?
+1. Open **Data** tab.
+1. Expand **sys** -> **links**
+1. Left-click on dslink name.
+1. In the **Metrics** panel search for version.
+
+<img src="https://raw.githubusercontent.com/IOT-DSA/docs/master/images/dslink_version.png" width="250" alt="Server Build">
 
 ## How can I access dslink's log file?
 ### Using DGLux designer
