@@ -52,3 +52,8 @@ An example of a fully configured OpenID Connect block within the server.json fil
   "scope": ["nickname", "profile", "email"]
 }
 ```
+
+We convert the following symbols to underscores "_" when importing username from the OpenID Connect provider. So `jane.doe@example.com` becomes `jane_doe_example_com`
+```
+"@", "=", "_", "+", "-", "!", ".", "|"
+```
