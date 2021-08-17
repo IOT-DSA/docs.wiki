@@ -47,7 +47,7 @@ DSA Server can work on various devices, starting with **Raspberry Pi** and going
 This configuration is recommended for small installation, like a single building with several systems.
 | CPU | RAM | HDD | Points |
 | - | - | - | - |
-| 1-2 | 2GB | 1GB | ≤ 2000 | 
+| 1-2 | 2GB | 2GB | ≤ 2000 | 
 
 #### Standard Installation
 This option is a good start for pretty much any project working with data from different sources.
