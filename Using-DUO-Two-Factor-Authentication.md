@@ -1,4 +1,4 @@
-DGLux Server provides a way to easily secure your server, beyond our authentication methods, with two-factor authentication. Current DUO is implemented, but more can certainly be added in the future.
+DGLux Server provides a way to easily secure your server, beyond our authentication methods, with two-factor authentication. Current [DUO](https://duo.com/) is implemented, but more can certainly be added in the future.
 
 Using DUO with DGLux Server is simple.
 
