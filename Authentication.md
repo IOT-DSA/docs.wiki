@@ -32,7 +32,7 @@ For authentication using LDAP, the following options are supported:
 * `ldap-with-fallback`: Authenticate first against your primary LDAP server. If this attempt fails, authenticate against a secondary LDAP server.
 * `ldap-with-fallback-and-file`: Authenticate first against your primary LDAP server. If this attempt fails, authenticate against a secondary LDAP server. If authentication against the secondary server fails, authenticate against the “users.json file” as described above.
 
-To configure the primary and secondary LDAP servers, edit the “server.json” file. Specify the settings for the primary server in a JSON object names “ldap” and, if using a secondary server, define its settings in a JSON object named “ldap2.”
+To configure the primary and secondary LDAP servers, edit the “server.json” file. Specify the settings for the primary server in a JSON object names `“ldap”`, and, if using a secondary server, define its settings in a JSON object named `"ldap2”`. If you specify one of the ldap-with-fallback options, you must specify the secondary server with the `"ldap2"` name otherwise you will receive an error indicating that the LDAP server is not configured.
 
 You can specify the following LDAP server settings in “servers.json” as key/value pairs (see DGLux Server LDAP Authentication for details):
 
