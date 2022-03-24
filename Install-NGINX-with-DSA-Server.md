@@ -25,7 +25,7 @@ nano /etc/nginx/nginx.conf
 ```
 ```nginx
 user www-data;
-worker_processes 2;
+worker_processes auto;
 pid /run/nginx.pid;
 include /etc/nginx/modules-enabled/*.conf;
 
@@ -90,7 +90,6 @@ http {
     include /etc/nginx/sites-enabled/*;
 }
 ```
-Set **worker_processes** to a number of cores on your server.
 
 ## 4. Configure DSA Server as a virtual host
 The configuration below allows only HTTPS connection and does a 301 redirect if requested over HTTP.
